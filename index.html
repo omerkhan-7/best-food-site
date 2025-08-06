@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bistro Bliss - Homepage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    /* Reset and base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+      width: 120%;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin: 0;
+    }
+
+    /* Container and layout */
+    .container {
+      width: 95%;
+      /* max-width: 2000px; */
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      background-color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      padding: 10px 60px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+      }
+    .logo {
+      font-weight: bold;
+      font-size: 20px;
+      color: black;
+      font-style: italic;
+      letter-spacing: 1px;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .logo svg {
+      height: 36px;
+      width: 36px;
+      fill: #b32d2e;
+    }
+  
+        
+
+.btn btn-primary {
+  background-color:#1b1b1b; /* 🔴 You can change this to your desired color */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px; /* 👈 smaller radius */
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #c72e3f; /* darker on hover */
+}
+
+/* Navigation Links Rounded */
+header nav a {
+  display: inline-block;
+  padding: 8px 14px;
+  margin: 0 5px;
+  background-color: #444; /* dark background for contrast */
+  color: white;
+  border-radius: 20px; /* pill shape */
+  font-size: 14px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+header nav a:hover {
+  background-color: #666;
+  transform: scale(1.05);
+}
+
+
+    /* Hero section */
+    .hero {
+      background-image: url("images/image.svg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      min-height: 500px; /* Adjust as needed */
+      padding: 100px 20px;
+
+      display: flex;
+      align-items: center;
+      justify-content: flex-start; /* or center */
+
+      color: white;
+      position: relative;
+    }
+
+    .hero-text {
+      max-width: 500px;
+      font-family: 'Georgia', serif;
+      color: #2f2300;
+    }
+    .hero-text h1 {
+      font-size: 48px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .hero-text p {
+      font-weight: 600;
+      font-size: 18px;
+      margin-bottom: 24px;
+      color: #555;
+      max-width: 400px;
+      margin: 20px 0;
+    }
+    .hero-text .btn-group {
+      display: flex;
+      gap: 20px;
+    }
+    .btn {
+      cursor: pointer;
+      font-weight: 600;
+      text-transform: uppercase;
+      padding: 12px 30px;
+      border-radius: 5px;
+      border: none;
+      font-size: 15px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      box-shadow: 0 3px 12px rgb(179 45 46 / 0.3);
+      user-select: none;
+      background-color: #d9792d;
+      color: white;
+    }
+    .btn-primary {
+      background-color: #b32d2e;
+      color: whitesmoke;
+    }
+    .btn-primary:hover {
+      background-color: #8c2223;
+    }
+    .btn-secondary {
+      background-color: transparent;
+      border: 2px solid #b32d2e;
+      color: #b32d2e;
+      font-weight: 700;
+    }
+    .btn-secondary:hover {
+      background-color: #b32d2e;
+      color: whitesmoke;
+    }
+    .hero-image {
+      flex-shrink: 0;
+      width: 400px;
+      height: 320px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgb(0 0 0 / 0.17);
+    }
+
+    /* Features section */
+    .features {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    
+    }
+
+    h1{
+      text-align: center; 
+      font-family: 'Georgia', serif;
+      margin-top: 80px;
+      padding-bottom: 0px;
+
+    }
+    .feature-card {
+      background: white;
+      border: 1px solid #eee;
+      border-radius: 14px;
+      padding: 28px 24px;
+      text-align: center;
+      width: 220px;
+      box-shadow: 0 0 6px rgb(0 0 0 / 0.05);
+      user-select: none;
+      transition: box-shadow 0.2s ease;
+      cursor: default;
+    }
+    .feature-card:hover {
+      box-shadow: 0 3px 20px rgb(179 45 46 / 0.3);
+    }
+    .feature-icon {
+      font-size: 40px;
+      margin-bottom: 14px;
+      color: #b32d2e;
+    }
+    .feature-title {
+      font-weight: 600;
+      text-align: center;
+      font-size: 20px;
+      margin-bottom: 8px;
+      
+    }
+    .feature-desc {
+      font-size: 12px;
+      color: #666;
+      line-height: 1.3;
+    }
+
+    /* About section */
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px; /* Gap between image and text */
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 20px;
+      background-color: #f1f1f1;
+      margin: 80px 30px;
+    }
+
+    .about-image-container {
+      position: relative;
+      flex: 1 1 45%;
+      min-width: 300px;
+    }
+
+    .about-image-container img {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+    }
+
+    .about-popup {
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 18px 22px;
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      border-radius: 14px;
+      width: calc(100% - 40px);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .about-text {
+      flex: 1 1 50%;
+      min-width: 300px;
+    }
+
+    .about-text h2 {
+      font-family: 'Georgia', serif;
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .about-text p {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 30px;
+      color: #444;
+    }
+
+    .btn-about {
+      padding: 12px 24px;
+      background-color: #c0392b;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+
+    .btn-about:hover {
+      background-color: #a93226;
+    }
+
+
+    /* About button */
+    .about-text .btn-about {
+      padding: 14px 42px;
+      border-radius: 38px;
+      background-color: transparent;
+      border: 1.5px solid black;
+      font-weight: 700;
+      color: black;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .about-text .btn-about:hover {
+      background-color: black;
+      color: white;
+    }
+
+    /* Services Section */
+    .services-section {
+      margin-top: 92px;
+      max-width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .services-section h1 {
+      font-weight: 500;
+      font-size: 40px;
+      color: black;
+      margin-bottom: 30px;
+      text-align:left;
+      font-family:'Georgia', serif;
+      user-select: none;
+    }
+    .services-cards {
+      display: flex;
+      gap: 28px;
+      justify-content: space-between;
+      flex-wrap:nowrap
+    }
+    .service-card {
+      width: 270px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 3px 18px rgb(0 0 0 / 0.09);
+      cursor: default;
+      user-select: none;
+      transition: box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      box-shadow: 0 7px 28px rgb(179 45 46 / 0.35);
+    }
+    .service-image {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-bottom: 1.8px solid #b32d2e;
+      display: block;
+    }
+    .service-desc {
+      padding: 16px 20px 22px 20px;
+    }
+    .service-desc h4 {
+      color: black;
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 8px;
+      text-align: left;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .service-desc p {
+      font-weight: 600;
+      font-size: 15px;
+      color: #342b1f;
+      line-height: 1.3;
+      text-align: left;
+    }
+/* Delivery Section */
+.delivery-section {
+  padding: 80px 10%;
+  background-color: #f1f1f1;
+  font-family: 'Poppins', sans-serif;
+  margin: 80px 20px;
+}
+
+.delivery-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+}
+
+.delivery-images {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+}
+
+.main-image {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.image-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.image-grid img {
+  width: 200px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Text Section */
+.delivery-text {
+  flex: 1;
+}
+
+.delivery-text h2 {
+  font-size: 42px;
+  font-weight: 600;
+  color: #1b1b1b;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+.subtext {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features-list li {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.features-list .icon {
+  font-size: 20px;
+  color: #bb1d2c;
+  margin-right: 12px;
+}
+
+
+    /* Testimonials Section */
+.testimonials-section {
+  padding: 60px 10%;
+  background-color: #fffefc;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.section-title {
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #1d1d1d;
+  font-family: 'Playfair Display', serif;
+}
+
+.testimonial-grid {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap:nowrap;
+}
+
+.testimonial-card {
+  background-color: #f9f8f6;
+  border-radius: 14px;
+  padding: 30px;
+  width: 300px;
+  text-align: left;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.quote {
+  color: #9e1e2d;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.description {
+  color: #444;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.testimonial-footer {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.user-info strong {
+  font-weight: 600;
+  color: #1c1c1c;
+  display: block;
+}
+
+.user-info span {
+  font-size: 14px;
+  color: #666;
+}
+
+
+ /* Blog Section  */
+.blog {
+  padding: 60px 0;
+  background-color: #f1f1f1;
+}
+
+/* Heading */
+.blog h3 {
+  font-size: 32px;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 30px;
+}
+
+/* Blog Content Layout */
+.blog-content {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  
+}
+
+/* Main Blog Styling */
+.main-blog {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+
+.main-blog img {
+  width: 950px;
+  height: 350px; /* 👈 reduced from 350px to 250px */
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.main-blog h4, .main-blog p {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Blog Cards Section */
+.blog-cards {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 👈 2 columns */
+  gap: 20px;
+}
+
+/* Individual Blog Card */
+.blog-card {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-card img {
+  width: 300px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.blog-card h5 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.blog-card p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #666;
+}
+
+
+    /* Footer */
+          
+      .footer {
+        background-color: #333;
+        padding: 60px 10px;
+        margin-top: 80px;
+        font-family: 'Inter', sans-serif;
+        color: white
+      }
+
+       /* Side-by-side Logo + Heading */
+      .logo-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+
+      .footer-logo {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
+      }
+
+      /* Heading Font */
+      .brand-heading {
+        font-family: 'Playfair Display', serif;
+        font-size: 22px;
+        color: white;
+        margin: 0;
+      }
+
+      /* Description */
+      .footer-desc {
+        font-size: 13px;
+        color: #aaa;
+        line-height: 1.5;
+        margin: 10px 0 15px;
+      }
+
+      /* Inline Social Icons */
+      .social-icons-inline {
+        display: flex;
+        gap: 10px;
+      }
+
+      .social-icons-inline img {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 1px solid #555;
+        background-color:#9e1e2d
+      }
+
+
+      .footer-content {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .footer-left,
+      .footer-center,
+      .footer-right {
+        flex: 1;
+        min-width: 120px;
+      }
+
+      .footer-left h3 {
+        font-size:20px !important;
+        color: white;
+        margin-bottom: 15px;
+      }
+
+      .footer-left p {
+        font-size: 14px;
+        color: #aaa;
+        line-height: 1.6;
+        margin-bottom: 10px;
+      }
+
+      .footer-left .copyright {
+        margin-top: 20px;
+        font-size: 13px;
+        color: #aaa;
+      }
+
+      .footer-center h3,
+      .footer-right h3 {
+        font-size: 15px;
+        color: white;
+        margin-bottom: 15px;
+      }
+
+      .footer-center ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .footer-center ul li {
+        margin-bottom: 8px;
+      }
+
+      .footer-center ul li a {
+        color: #666;
+        text-decoration: none;
+        font-size: 13px;
+        transition: color 0.3s ease;
+      }
+
+      .footer-center ul li a:hover {
+        color: black
+      }
+
+      .footer-right .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .footer-right .gallery img {
+        width: 200%;  
+        height: auto;
+        border-radius: 8px;
+        object-fit: cover;
+      }
+      .footer-bottom {
+        margin-top: 40px;
+        text-align: center;
+      }
+
+      .footer-bottom hr {
+        border: 0;
+        border-top: 1px solid #555;
+        margin-bottom: 10px;
+      }
+
+      .footer-bottom p {
+        font-size: 13px;
+        color: #aaa;
+      }
+
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero {
+        flex-wrap: wrap;
+        padding: 30px 30px;
+        min-height: auto;
+      }
+      .hero-image {
+        width: 100%;
+        height: 280px;
+        margin-top: 20px;
+      }
+      .about-section {
+        flex-direction: column;
+        align-items: center;
+      }
+      .about-image-container {
+        width: 95%;
+        height: auto;
+        max-height: 480px;
+      }
+      .about-text {
+        max-width: 95%;
+        margin-top: 30px;
+      }
+      .services-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .services-section h3 {
+        font-size: 22px;
+      }
+      .delivery-section {
+        flex-direction: column;
+        gap: 30px;
+      }
+      .delivery-left, .delivery-right {
+        flex-basis: 100%;
+      }
+      .delivery-right {
+        flex-wrap: nowrap;
+        gap: 12px;
+      }
+      .delivery-right img {
+        height: 180px;
+      }
+    }
+    @media (max-width: 480px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+      nav {
+        font-size: 12px;
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .hero-text h1 {
+        font-size: 32px;
+      }
+      .hero-text p {
+        font-size: 14px;
+      }
+      .btn {
+        padding: 10px 28px;
+        font-size: 13px;
+      }
+      .feature-card {
+        width: 45%;
+      }
+      .service-card {
+        width: 90%;
+        margin: 0 auto;
+        margin-bottom: 20px;
+      }
+      .delivery-right {
+        gap: 12px;
+      }
+      .delivery-right img {
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="container" aria-label="Website header with logo and navigation">
+    <div class="logo" aria-label="Bistro Bliss logo">
+      <img src="images/logo1.png" alt="Bistro Bliss Logo" style="height: 36px; width: 36px;"/> 
+      Bistro Bliss
+    </div>
+    <nav role="navigation" aria-label="Primary navigation">
+      <a href="#" tabindex="0">Home</a>
+      <a href="#" tabindex="0">Menu</a>
+      <a href="#" tabindex="0">Services</a>
+      <a href="#" tabindex="0">About</a>
+      <a href="#" tabindex="0">Contact</a>
+      <button class="btn btn-primary" type="button" aria-label="Book A Table button">Book A Table</button> 
+    </nav>
+  </header>
+
+  <main class="container" role="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero section showcasing best food for your taste">
+      <div class="hero-text">
+        <!-- <h1>Best food for your taste</h1> -->
+        <!-- <p>Discover delectable cuisine and unforgettable moments in our welcoming, culinary haven.</p> -->
+        <div class="btn-group">
+          <!-- <button class="btn btn-primary" type="button" aria-label="Order Now button">Book A Table</button> -->
+          <!-- <button class="btn btn-secondary" type="button" aria-label="Learn More button">Explore Menu</button> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <h1>Browse Our Menu</h1>
+    <section class="features" aria-label="Features offered by Bistro Max">
+      <article class="feature-card" aria-describedby="breakfast-desc" tabindex="0" role="article">
+          <div class="feature-icon" aria-hidden="true">🍳</div>
+          <h5 class="feature-title">Breakfast</h5>
+          <p class="feature-desc" id="breakfast-desc">In the new era of technology we look in the future with certainty and pride for our life.</p>
+          <h5 style="margin-top: 20px;">Explore Menu</h5> <!-- Added Explore Menu heading -->
+      </article>
+      <article class="feature-card" aria-describedby="mid-afternoon-desc" tabindex="0" role="article">
+          <div class="feature-icon" aria-hidden="true">☕</div>
+          <h5 class="feature-title">Main Dishes</h5>
+          <p class="feature-desc" id="mid-afternoon-desc">In the new era of technology we look in the future with certainty and pride for our life.</p>
+          <h5 style="margin-top: 20px;">Explore Menu</h5> <!-- Added Explore Menu heading -->
+      </article>
+      <article class="feature-card" aria-describedby="dinner-desc" tabindex="0" role="article">
+          <div class="feature-icon" aria-hidden="true">🍽️</div>
+          <h3 class="feature-title">Drinks</h3>
+          <p class="feature-desc" id="dinner-desc">In the new era of technology we look in the future with certainty and pride for our life.</p>
+          <h5 style="margin-top: 20px;">Explore Menu</h5> <!-- Added Explore Menu heading -->
+      </article>
+      <article class="feature-card" aria-describedby="desserts-desc" tabindex="0" role="article">
+          <div class="feature-icon" aria-hidden="true">🍰</div>
+          <h5 class="feature-title">Desserts</h5>
+          <p class="feature-desc" id="desserts-desc">In the new era of technology we look in the future with certainty and pride for our life.</p>
+          <h5 style="margin-top: 20px;">Explore Menu</h5> <!-- Added Explore Menu heading -->
+      </article>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" aria-label="About Bistro Max section highlighting healthy food">
+      <div class="about-image-container" aria-hidden="true">
+          <img src="images/food.png" alt="Family enjoying healthy food dishes" loading="lazy" style="width: 100%; height: auto;"/> <!-- Adjusted image size -->
+          <div class="about-popup" style="background: rgba(0, 0, 0, 0.7); padding: 18px 22px; position: absolute; left: 20px; bottom: 20px; border-radius: 14px; width: calc(100% - 40px);"> <!-- Changed background color -->
+              Come and visit us <br><br>(414) 857 - 0107 <br><br>happytummy@restaurant.com <br><br>837 W. Marshall Lane Marshalltown, IA 50158, Los Angeles
+          </div>
+      </div>
+      <div class="about-text">
+          <h2 style="font-family: 'Georgia', serif;">We provide healthy <br>food for your family.</h2> <!-- Changed font -->
+          <p>Our story began with a vision to create a unique dining experience that merges fine dining, exceptional service, and a vibrant ambiance. Rooted in city's rich culinary culture, we aim to honor our local roots while infusing a global palate. <br><br> At place, we believe that dining is not just about food, but also about the overall experience. Our staff, renowned for their warmth and dedication, strives to make every visit an unforgettable event.</p>
+          <button class="btn-about" type="button" aria-label="Read more about healthy food services">More About Us</button>
+      </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section class="services-section" aria-label="Unique services offered for events">
+      <h1>We also offer unique <br>services for your events</h1>
+      <div class="services-cards">
+        <article class="service-card" tabindex="0" role="article" aria-describedby="catering-desc">
+          <img src="images/caterings.svg" alt="Catering food trays with colorful fresh ingredients and elegant setup" loading="lazy" onerror="this.style.display='none';" />
+          <div class="service-desc">
+            <h4>Catering</h4>
+            <p id="catering-desc">In the new era of technology we look in the future with certainty for life.</p>
+          </div>
+        </article>
+        <article class="service-card" tabindex="0" role="article" aria-describedby="birthday-desc">
+          <img src="images/birthdays.svg" alt="Birthday party with joyful people celebrating with balloons and food" loading="lazy" onerror="this.style.display='none';" />
+          <div class="service-desc">
+            <h4>Birthdays</h4>
+            <p id="birthday-desc">In the new era of technology we look in the future with certainty for life.</p>
+          </div>
+        </article>
+        <article class="service-card" tabindex="0" role="article" aria-describedby="weddings-desc">
+          <img src="images/weddings.svg"Elegant wedding reception setup with beautiful floral arrangements and gourmet dishes" loading="lazy" onerror="this.style.display='none';" />
+          <div class="service-desc">
+            <h4>Weddings</h4>
+            <p id="weddings-desc">In the new era of technology we look in the future with certainty for life.</p>
+          </div>
+        </article>
+        <article class="service-card" tabindex="0" role="article" aria-describedby="events-desc">
+          <img src="images/events.svg" alt="Corporate event with people networking and enjoying plated food" loading="lazy" onerror="this.style.display='none';" />
+          <div class="service-desc">
+            <h4>Events</h4>
+            <p id="events-desc">In the new era of technology we look in the future with certainty for life.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+   
+    <!-- Delivery Section -->
+  <section class="delivery-section">
+    <div class="delivery-container">
+      <!-- Left Side Images -->
+      <div class="delivery-images">
+        <img src="images/delivery1.svg" alt="Chef preparing food" class="main-image" />
+        <div class="image-grid">
+          <img src="images/delivery2.svg" alt="Shrimp dish" />
+          <img src="images/delivery3.svg" alt="Skewers dish" />
+        </div>
+      </div>
+
+      <!-- Right Side Content -->
+      <div class="delivery-text">
+        <h2>Fastest Food <br> Delivery in City</h2>
+        <p class="subtext">
+          Our visual designer lets you quickly and of drag a down<br />
+          your way to customapps for both keep desktop.
+        </p>
+        <ul class="features-list">
+          <li><i class="icon">⏱️</i> Delivery within 30 minutes</li>
+          <li><i class="icon">🏷️</i> Best Offer & Prices</li>
+          <li><i class="icon">🛒</i> Online Services Available</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+
+
+   <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <h2 class="section-title">What Our Customers Say</h2>
+
+      <div class="testimonial-grid">
+        <!-- Testimonial Card 1 -->
+        <div class="testimonial-card">
+          <h3 class="quote">“The best restaurant”</h3>
+          <p class="description">
+            Last night, we dined at place and were simply blown away. From the moment we stepped in, we were enveloped in an inviting atmosphere and greeted with warm smiles.
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/customer1.svg" alt="Sophie Robson" class="avatar" />
+            <div class="user-info">
+              <strong>Sophie Robson</strong>
+              <span>Los Angeles, CA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial Card 2 -->
+        <div class="testimonial-card">
+          <h3 class="quote">“Simply delicious”</h3>
+          <p class="description">
+            Place exceeded my expectations on all fronts. The ambiance was cozy and relaxed, making it a perfect venue for our anniversary dinner. Each dish was prepared and beautifully presented.
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/customer2.png" alt="Matt Cannon" class="avatar" />
+            <div class="user-info">
+              <strong>Matt Cannon</strong>
+              <span>San Diego, CA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial Card 3 -->
+        <div class="testimonial-card">
+          <h3 class="quote">“One of a kind restaurant”</h3>
+          <p class="description">
+            The culinary experience at place is first to none. The atmosphere is vibrant, the food – nothing short of extraordinary. The food was the highlight of our evening. Highly recommended.
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/customer3.png" alt="Andy Smith" class="avatar" />
+            <div class="user-info">
+              <strong>Andy Smith</strong>
+              <span>San Francisco, CA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="blog">
+      <div class="container">
+        <h3>Our Blog & Articles</h3>
+        <div class="blog-content">
+          <div class="main-blog">
+            <img src="images/blog.svg" alt="Main Blog">
+            <p>January 3, 2023</p>
+            <h4>The secret tips & tricks to prepare a perfect burger & pizza for our customers</h4>
+            <p>Lorem ipsum dolor sit amet consectetur of a adipiscing elit. Cras enim quis nibholm varius amet gravida ut facilisis neque egestas.</p>
+          </div>
+          <div class="blog-cards">
+            <div class="blog-card">
+              <img src="images/blog1.svg" alt="Fries">
+              <p>January 3, 2023</p>
+              <h5>How to prepare the perfect french fries in an air fryer</h5>
+            </div>
+            <div class="blog-card">
+              <img src="images/blog2.svg" alt="Chicken Tenders">
+              <p>January 3, 2023</p>
+              <h5>How to prepare delicious chicken tenders</h5>
+            </div>
+            <div class="blog-card">
+              <img src="images/blog3.svg" alt="Cupcakes">
+              <p>January 3, 2023</p>
+              <h5>7 delicious cheesecake recipes you can prepare</h5>
+            </div>
+            <div class="blog-card">
+              <img src="images/blog4.svg" alt="Pizza">
+              <p>January 3, 2023</p>
+              <h5>5 great pizza restaurants you should visit in this city</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-left">
+          <!-- Logo and Bistro Bliss Side by Side -->
+          <div class="logo-title">
+            <img src="images/logo1.png" alt="Logo" class="footer-logo" />
+            <h3 class="brand-heading">Bistro Bliss</h3>
+          </div>
+
+          <!-- Description -->
+          <p class="footer-desc">
+            In the new era of technology we look a in the future with certainty and pride to for our company and.
+          </p>
+
+          <!-- Inline Social Icons -->
+          <div class="social-icons-inline">
+            <img src="images/social1.png" alt="icon1" />
+            <img src="images/social2.png" alt="icon2" />
+            <img src="images/social3.svg" alt="icon3" />
+            <img src="images/social4.png" alt="icon4" />
+          </div>
+        </div>
+
+
+        <div class="footer-center">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Delivery</a></li>
+          </ul>
+        </div>
+        <div class="footer-center">
+          <h3>Utility Pages</h3>
+          <ul>
+            <li><a href="#">Style Guide</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Licenses</a></li>
+            <li><a href="#">Protected</a></li>
+            <li><a href="#">Not Found (404)</a></li>
+            <li><a href="#">Password</a></li>
+            <li><a href="#">Instructions</a></li>
+          </ul>
+        </div>
+        <div class="footer-right">
+          <h3>Follow Us On Instagram</h3>
+          <div class="gallery">
+            <img src="images/insta1.svg" alt="">
+            <img src="images/insta2.png" alt="">
+            <img src="images/insta3.png" alt="">
+            <img src="images/insta4.png" alt="">
+          </div>
+        </div>
+        
+      </div>
+          <!-- Bottom Line and Copyright -->
+        <div class="footer-bottom">
+          <hr />
+          <p>Copyright © 2023 Hashtag Developer. All Rights Reserved</p>
+        </div>
+    </footer>
+   
+
+
+  </main>
+</body>
+</html>
